@@ -9,12 +9,16 @@ Het beheer van de competitie doe je in **Business Central** (BC), in het bedrijf
 
 Na het kiezen van het profiel *KNLTB* zie je het rolcentrum. Bovenaan staan tegels met aantallen:
 
+<!-- agent:begin role-center-tiles -->
+
 | Tegel | Betekenis |
 |---|---|
 | **Leden** | Aantal leden in de KNLTB-ledenlijst. |
 | **Inschrijvingen** | Totaal aantal inschrijvingen. |
 | **Gewijzigd** | Inschrijvingen die na de eerste bevestiging zijn gewijzigd. |
 | **Geannuleerd** | Ingetrokken inschrijvingen. |
+
+<!-- agent:end role-center-tiles -->
 
 Daaronder staan per competitie het aantal individuele en teaminschrijvingen en het aantal uitgelote teams, en een grafiek met het verloop van de inschrijvingen. Welke competitie in de grafiek staat, stel je in bij **KNLTB-configuratie**; leeg laten toont alle competities.
 
@@ -25,6 +29,8 @@ Daaronder staan per competitie het aantal individuele en teaminschrijvingen en h
 
 ## Het menu
 
+<!-- agent:begin role-center-menu -->
+
 | Groep | Wat staat erin |
 |---|---|
 | **Inschrijvingen** | *Inschrijvingen*, *Teams*, *Leden in meerdere teams* |
@@ -33,6 +39,8 @@ Daaronder staan per competitie het aantal individuele en teaminschrijvingen en h
 | **Instellingen → Baanschema** | *Banen*, *Sponsors*, *Wedstrijden inhalen*, *Baanschema-instellingen* |
 | **Instellingen → KNLTB-koppeling** | *KNLTB-configuratie*, *KNLTB-synchronisatie-instellingen*, *KNLTB-blad importeren*, *Importtoewijzingen* |
 | **Competitiebijdrage** | *Uitnodigingen*, *Wedstrijden*, *Teambijdragen in Excel*, *Teambijdragen (PDF)* |
+
+<!-- agent:end role-center-menu -->
 
 ## Het seizoen in grote lijnen
 

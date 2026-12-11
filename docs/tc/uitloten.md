@@ -6,12 +6,16 @@ Per competitie bepaal je hoeveel teams er per dagdeel en samenstelling mee mogen
 
 Ga naar **Instellingen → Competitie-instellingen → Uitlootinstellingen** (of kies **Uitlootinstellingen** in de lijst *Competities*) en maak per regel:
 
+<!-- agent:begin draw-setup-fields -->
+
 | Veld | Betekenis |
 |---|---|
 | **Competitie** | De competitie waarvoor de regel geldt. |
 | **Dagdeel** | Bijvoorbeeld donderdagavond, vrijdagmiddag of zaterdag. |
 | **Samenstelling** | Bijvoorbeeld dames dubbel of gemengd. **Leeg** = het maximum geldt voor alle samenstellingen samen (bijvoorbeeld bij de najaarscompetitie). **Heren/Dames** = één maximum voor heren- en damesteams samen. |
 | **Max. teams** | Het maximum aantal teams voor die combinatie. |
+
+<!-- agent:end draw-setup-fields -->
 
 Een nieuw seizoen? Gebruik **Uitlootinstellingen kopiëren** om de regels van het vorige seizoen over te nemen. Regels die al bestaan, blijven ongewijzigd.
 
@@ -20,11 +24,15 @@ Een nieuw seizoen? Gebruik **Uitlootinstellingen kopiëren** om de regels van he
 1. Ga naar **Competities**, kies de competitie en kies **Uitloten Teams**.
 2. Vul de opties in:
 
+<!-- agent:begin draw-options -->
+
 | Optie | Wat doet het |
 |---|---|
 | **Eerdere competities** | De codes van eerdere competities (meerdere gescheiden met `|`). Teams die daar zijn uitgeloot, krijgen **voorrang** en worden niet opnieuw uitgeloot. |
 | **Dubbele inschrijvingen eerst uitloten** | Heeft een inschrijver meerdere teams ingeschreven, dan blijft er één over: het team met voorrang, anders de eerste inschrijving. De overige worden als eerste uitgeloot. |
 | **Vrijwilligers meewegen** | Teams met vrijwilligers hebben minder kans. De kans om uitgeloot te worden is 1 gedeeld door (1 + aantal vrijwilligers in het team). |
+
+<!-- agent:end draw-options -->
 
 <figure markdown="span">
   ![Dialoog Uitloten Teams](../assets/img/tc-uitloten-dialoog.png)
