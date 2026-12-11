@@ -6,6 +6,8 @@ Voordat leden zich kunnen inschrijven, maak je de competitie aan en leg je vast 
 
 Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een nieuwe regel.
 
+<!-- agent:begin competition-fields -->
+
 | Veld | Wat vul je in |
 |---|---|
 | **Code** en **Naam** | Bijvoorbeeld `VOORJAAR2027`. De naam zien leden in de keuzelijst. |
@@ -20,6 +22,8 @@ Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een
 | **CC-e-mail** | Adres(sen) die een kopie krijgen van elke bevestigingsmail. Meerdere adressen scheid je met een puntkomma. |
 | **Vergoedingen en kosten** | *KNLTB-contributie: vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
 
+<!-- agent:end competition-fields -->
+
 <figure markdown="span">
   ![Competitiekaart](../assets/img/tc-competitiekaart.png)
   <figcaption>De competitiekaart. Onder <em>Inschrijvingen</em> zie je direct hoeveel actieve registraties, teams, individuele inschrijvingen en uitgelote teams er zijn.</figcaption>
@@ -32,6 +36,8 @@ Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een
 
 Ga naar **Competitiesoorten** en maak per competitie de soorten aan waaruit leden kunnen kiezen, bijvoorbeeld een speeldag met samenstelling en leeftijdscategorie.
 
+<!-- agent:begin competition-type-fields -->
+
 | Veld | Betekenis |
 |---|---|
 | **Code** en **Naam** | De naam zien leden in het formulier. Zet de wedstrijdopzet tussen haakjes, bijvoorbeeld *(DD-HD-2GD)*: het systeem leest daar het aantal enkels en dubbels uit. |
@@ -41,6 +47,8 @@ Ga naar **Competitiesoorten** en maak per competitie de soorten aan waaruit lede
 | **Aantal enkels / dubbels** | Voor het baanschema. |
 | **Max. banen** | Aantal banen dat een team bij de start tegelijk mag gebruiken als er ruimte is. Leeg of 0: 2. |
 | **Thema** | Eventueel een eigen thema. |
+
+<!-- agent:end competition-type-fields -->
 
 ### Competitiesoorten kopiëren
 

@@ -10,6 +10,8 @@ Ga naar **Instellingen → Baanschema → Banen**. Met **Standaardbanen aanmaken
 
 ### Baanschema-instellingen
 
+<!-- agent:begin schedule-settings -->
+
 | Instelling | Betekenis |
 |---|---|
 | **Lettertype** | Het lettertype van het schema. |
@@ -18,6 +20,8 @@ Ga naar **Instellingen → Baanschema → Banen**. Met **Standaardbanen aanmaken
 | **Max. teams alleen overdekt** | Bij zoveel thuisteams of minder worden alleen overdekte banen gebruikt, zodat er bij slecht weer gespeeld kan worden. |
 | **Mededeling** | Tekst onderaan het schema met de regels van de dag. |
 | **Pagina met regels / Tekst van de regels** | De regelspagina van het afdrukbare document. Leeg: de standaardregels van de TC. |
+
+<!-- agent:end schedule-settings -->
 
 Onder **Sponsors** stel je de sponsorlogo's in die op het schema komen.
 
@@ -42,6 +46,8 @@ Onder **Sponsors** stel je de sponsorlogo's in die op het schema komen.
 
 ### Aanpassen
 
+<!-- agent:begin schedule-actions -->
+
 | Actie | Wat doet het |
 |---|---|
 | **Opnieuw genereren** | Maakt het schema van de dag opnieuw. Vergrendelde regels blijven staan. |
@@ -49,6 +55,8 @@ Onder **Sponsors** stel je de sponsorlogo's in die op het schema komen.
 | **Baanschema bewerken** | Bewerk de regels handmatig. |
 | **Team naar een andere baan verplaatsen** | Kies *Van baan*, *Naar baan* en *Vanaf ronde*. Alle latere rondes op die baan worden meeverplaatst. De baan moet in die rondes vrij zijn. |
 | **Team verwijderen** | Haalt een team uit het schema. |
+
+<!-- agent:end schedule-actions -->
 
 ### Melding "te veel teams"
 

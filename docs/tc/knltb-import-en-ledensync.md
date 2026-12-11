@@ -14,11 +14,15 @@ Elke nacht (02:00 UTC) haalt een koppeling de ledenlijst van de club op uit Mijn
 
 Van de KNLTB-site download je drie Excel-bladen (.xlsx). Elk blad importeer je apart.
 
+<!-- agent:begin import-types -->
+
 | Type import | Inhoud | Wat doet het in BC |
 |---|---|---|
 | **Registrations** | Alle inschrijvingen van de club bij de KNLTB | Vult klasse, teamnaam en bijbehorende gegevens bij de inschrijvingen. |
 | **Invites** | Uitnodigingen met datum, starttijd, aankomst, teams en captain | Koppelt de KNLTB-teams aan jullie inschrijvingen en bevat de starttijden. |
 | **Games** | Wedstrijden met datum, tijd en uitslag | Basis voor het [baanschema](baanschema.md) en de bijdrage. |
+
+<!-- agent:end import-types -->
 
 ### Stappen
 

@@ -4,6 +4,8 @@ Ga naar **Inschrijvingen → Inschrijvingen** (de pagina heet *KNLTB-inschrijvin
 
 ## Wat zie je in de lijst?
 
+<!-- agent:begin registration-columns -->
+
 | Kolom | Betekenis |
 |---|---|
 | **Competitiecode / Code voor het type competitie** | Waarvoor is ingeschreven. |
@@ -16,6 +18,8 @@ Ga naar **Inschrijvingen → Inschrijvingen** (de pagina heet *KNLTB-inschrijvin
 | **Aantal spelers** | Inclusief de registrant. Leeg bij individuele inschrijvingen. |
 | **Niet compleet** (kolom *Niet com…*) | Het team heeft minder spelers dan gewenst, dus individuele inschrijvingen kunnen er nog bij. |
 | **Lid van meerdere teams** | Een speler staat ook in een ander team van dezelfde competitie. |
+
+<!-- agent:end registration-columns -->
 
 <figure markdown="span">
   ![Lijst met KNLTB-inschrijvingen](../assets/img/tc-inschrijvingenlijst.png)
