@@ -12,7 +12,10 @@ Nieuwe inschrijvingen hebben nog geen teamcode. Met de actie **Teams indelen** b
 2. Controleer de voorstellen in **Teamclassificatie**. Twijfelgevallen kun je met **Koppel aan kandidaat-team** bij een bestaand team onderbrengen. Je kunt ook een teamnaam invullen.
 3. Kies **Classificatie toepassen**. Het systeem maakt voor elke nieuwe groep een team met een code en koppelt de inschrijvingen.
 
-<!-- screenshot: tc-teamclassificatie | Pagina Teamclassificatie met voorstel en kandidaat-teams (fictieve namen) -->
+<figure markdown="span">
+  ![Teamclassificatie](../assets/img/tc-teamclassificatie.png)
+  <figcaption>Het voorstel in <em>Teamclassificatie</em>. In de kolom <em>Resultaat</em> staat <em>Nieuw team</em>, <em>Gevonden</em> of <em>Twijfel</em>; <em>Overlap %</em> laat zien hoeveel spelers overeenkomen.</figcaption>
+</figure>
 
 ## Leden in meerdere teams
 

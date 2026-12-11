@@ -8,4 +8,4 @@ De site is een MkDocs Material-site en wordt met GitHub Actions naar GitHub Page
 
 Lokaal bekijken: `pip install -r requirements.txt` en daarna `mkdocs serve`.
 
-Geen persoonsgegevens, geheimen of tokens in deze repository. Schermafbeeldingen alleen met fictieve data (zie [SCREENSHOTS.md](SCREENSHOTS.md)).
+Geen persoonsgegevens, geheimen of tokens in deze repository. Schermafbeeldingen alleen met fictieve data.

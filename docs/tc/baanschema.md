@@ -29,7 +29,10 @@ Onder **Sponsors** stel je de sponsorlogo's in die op het schema komen.
 1. Ga naar **Competities**, kies de competitie en kies **Baanschema's maken**. Het systeem maakt de schema's voor alle speeldagen, op volgorde van datum. Je kunt kiezen om dagen met een bestaand schema over te slaan.
 2. Open een schema met **Baanschema** in de lijst of in het rolcentrum. Met **Vorige dag** en **Volgende dag** blader je door de speeldagen.
 
-<!-- screenshot: tc-baanschema | Pagina KNLTB-baanschema voor één speeldag (fictieve teams) -->
+<figure markdown="span">
+  ![KNLTB-baanschema](../assets/img/tc-baanschema.png)
+  <figcaption>Het baanschema van één speeldag: per starttijd en baan staat welk team speelt. Teamnamen zijn onherkenbaar gemaakt.</figcaption>
+</figure>
 
 ### Hoe verdeelt het systeem de banen?
 

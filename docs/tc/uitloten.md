@@ -26,9 +26,17 @@ Een nieuw seizoen? Gebruik **Uitlootinstellingen kopiëren** om de regels van he
 | **Dubbele inschrijvingen eerst uitloten** | Heeft een inschrijver meerdere teams ingeschreven, dan blijft er één over: het team met voorrang, anders de eerste inschrijving. De overige worden als eerste uitgeloot. |
 | **Vrijwilligers meewegen** | Teams met vrijwilligers hebben minder kans. De kans om uitgeloot te worden is 1 gedeeld door (1 + aantal vrijwilligers in het team). |
 
+<figure markdown="span">
+  ![Dialoog Uitloten Teams](../assets/img/tc-uitloten-dialoog.png)
+  <figcaption>De dialoog <em>Uitloten Teams</em> met de competitiecode en de drie opties.</figcaption>
+</figure>
+
 3. Bevestig. Het systeem toont een lijst met **Uitgelote teams**: dagdeel, samenstelling, competitiesoort, de registrant, de teamnaam, het aantal teams voor het uitloten en het maximum.
 
-<!-- screenshot: tc-uitgelote-teams | Pagina Uitgelote teams na een loting (fictieve teams) -->
+<figure markdown="span">
+  ![Uitgelote teams](../assets/img/tc-uitgelote-teams.png)
+  <figcaption>Na het uitloten meldt het systeem hoeveel teams zijn uitgeloot. De lijst <em>Uitgelote teams</em> laat zien welke. Namen zijn onherkenbaar gemaakt.</figcaption>
+</figure>
 
 !!! info "Voorrang gaat voor"
     Alleen teams zonder voorrang worden uitgeloot. Hebben de teams met voorrang alleen al het maximum overschreden, dan krijg je een waarschuwing en worden alleen de teams zonder voorrang uitgeloot.
