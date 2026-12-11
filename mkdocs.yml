@@ -1,0 +1,79 @@
+site_name: Handleiding Competitie PVDV
+site_description: Zo gebruik je het inschrijfsysteem voor de KNLTB-competitie van PVDV Tennis
+site_url: https://handleiding.pvdv.app/
+repo_url: https://github.com/1vision365/pvdv-docs
+repo_name: 1vision365/pvdv-docs
+edit_uri: edit/main/docs/
+copyright: 'Een site van <a class="made-by" href="https://1vision365.com"><img src="/assets/logo-1vision365.svg" alt="1Vision365"></a>'
+
+theme:
+  name: material
+  language: nl
+  logo: assets/logo-pvdv.png
+  favicon: assets/logo-pvdv.png
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Schakel naar donkere modus
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Schakel naar lichte modus
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang: nl
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Voor leden en captains:
+      - leden/index.md
+      - Inschrijven met een team: leden/inschrijven-team.md
+      - Individueel inschrijven: leden/inschrijven-individueel.md
+      - Jeugdinschrijving: leden/inschrijven-jeugd.md
+      - Wijzigen of intrekken: leden/wijzigen-intrekken.md
+      - Na je inschrijving: leden/na-inschrijving.md
+  - Voor de TC:
+      - tc/index.md
+      - Een competitie opzetten: tc/competitie-opzetten.md
+      - Inschrijvingen beheren: tc/inschrijvingen-beheren.md
+      - Teams en dubbele spelers: tc/teams-en-dubbele-spelers.md
+      - Uitloten: tc/uitloten.md
+      - Baanschema: tc/baanschema.md
+      - KNLTB-import en ledensync: tc/knltb-import-en-ledensync.md
+      - Teambijdragen: tc/teambijdragen.md
+  - Veelgestelde vragen: faq.md
+  - Contact: contact.md
