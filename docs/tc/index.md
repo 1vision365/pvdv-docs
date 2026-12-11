@@ -18,7 +18,10 @@ Na het kiezen van het profiel *KNLTB* zie je het rolcentrum. Bovenaan staan tege
 
 Daaronder staan per competitie het aantal individuele en teaminschrijvingen en het aantal uitgelote teams, en een grafiek met het verloop van de inschrijvingen. Welke competitie in de grafiek staat, stel je in bij **KNLTB-configuratie**; leeg laten toont alle competities.
 
-<!-- screenshot: tc-rolcentrum | Rolcentrum KNLTB met tegels, lijst met competities en grafiek (demobedrijf met fictieve leden) -->
+<figure markdown="span">
+  ![Rolcentrum KNLTB](../assets/img/tc-rolcentrum.png)
+  <figcaption>Het rolcentrum met tegels, de lijst met competities en de grafiek met teamregistraties per dagdeel.</figcaption>
+</figure>
 
 ## Het menu
 

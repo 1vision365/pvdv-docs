@@ -10,17 +10,20 @@ Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een
 |---|---|
 | **Code** en **Naam** | Bijvoorbeeld `VOORJAAR2027`. De naam zien leden in de keuzelijst. |
 | **Startdatum / einddatum** | De periode van de competitie. |
-| **Inschrijfstart** | Eerste dag waarop leden kunnen kiezen voor deze competitie. Leeg: direct open. |
-| **Inschrijfdeadline** | Laatste dag (tot en met) waarop leden kunnen inschrijven. |
-| **Wijzigdeadline** | Laatste dag waarop leden hun inschrijving via het formulier kunnen wijzigen of intrekken. Leeg: dezelfde datum als de inschrijfdeadline. Daarna liggen de inschrijvingen vast bij de KNLTB. |
+| **Startdatum inschrijving** | Eerste dag waarop leden kunnen kiezen voor deze competitie. Leeg: direct open. |
+| **Uiterste inschrijfdatum** | Laatste dag (tot en met) waarop leden kunnen inschrijven. |
+| **Uiterste aanpassingsdatum** | Laatste dag waarop leden hun inschrijving via het formulier kunnen wijzigen of intrekken. Leeg: dezelfde datum als de inschrijfdeadline. Daarna liggen de inschrijvingen vast bij de KNLTB. |
 | **Actief** | Alleen actieve competities zijn in het formulier te kiezen. |
 | **Leeftijdscategorie** | *Senior* of *Jeugd*. Dit bepaalt hoe het formulier eruitziet (zie [Jeugdinschrijving](../leden/inschrijven-jeugd.md)). |
-| **Toegestane inschrijfsoorten** | *Team en individueel*, *Alleen team* of *Alleen individueel*. |
-| **Formulierthema** | De kleuren en achtergrond van het formulier voor deze competitie. |
+| **Toegestane registratietypen** | *Team en individueel*, *Alleen team* of *Alleen individueel*. |
+| **Themacode** | De kleuren en achtergrond van het formulier voor deze competitie. |
 | **CC-e-mail** | Adres(sen) die een kopie krijgen van elke bevestigingsmail. Meerdere adressen scheid je met een puntkomma. |
-| **Bijdragen en kosten** | De KNLTB-bijdrage voor vrijdagteams en overige teams, schoonmaakkosten per team en kosten per blik. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
+| **Vergoedingen en kosten** | *KNLTB-contributie: vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
 
-<!-- screenshot: tc-competitielijst | Lijst Competities met de datumvelden, Actief en Leeftijdscategorie -->
+<figure markdown="span">
+  ![Competitiekaart](../assets/img/tc-competitiekaart.png)
+  <figcaption>De competitiekaart. Onder <em>Inschrijvingen</em> zie je direct hoeveel actieve registraties, teams, individuele inschrijvingen en uitgelote teams er zijn.</figcaption>
+</figure>
 
 !!! warning "Let op de volgorde"
     Zet **Actief** pas aan als de competitiesoorten klaarstaan. Anders kunnen leden zich inschrijven voor een competitie waarin nog niets te kiezen valt.

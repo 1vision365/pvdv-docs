@@ -1,23 +1,26 @@
 # Inschrijvingen beheren
 
-Ga naar **Inschrijvingen → Inschrijvingen**. Elke regel is één inschrijving van een lid of team.
+Ga naar **Inschrijvingen → Inschrijvingen** (de pagina heet *KNLTB-inschrijvingen*). Elke regel is één inschrijving van een lid of team.
 
 ## Wat zie je in de lijst?
 
 | Kolom | Betekenis |
 |---|---|
-| **Competitie / competitiesoort** | Waarvoor is ingeschreven. |
-| **Soort** | *Team* of *Individueel*. |
-| **Registrant** | Het lid dat heeft ingeschreven (bij een team: meestal de captain). |
+| **Competitiecode / Code voor het type competitie** | Waarvoor is ingeschreven. |
+| **Soort registratie** | *Team* of *Individueel*. |
+| **Naam van de registrant** | Het lid dat heeft ingeschreven (bij een team: meestal de captain). |
 | **Teamcode** | De code van het team. Een team houdt zijn code in alle competities. |
 | **Wijzigcode** | De code waarmee het lid kan wijzigen of intrekken. |
 | **Status** | *Bevestigd*, *Gewijzigd*, *Geannuleerd* of *Vervangen*. |
 | **Uitgeloot** | Het team is bij het uitloten aangewezen als uitgeloot. |
 | **Aantal spelers** | Inclusief de registrant. Leeg bij individuele inschrijvingen. |
-| **Niet compleet** | Het team heeft minder spelers dan gewenst, dus individuele inschrijvingen kunnen er nog bij. |
+| **Niet compleet** (kolom *Niet com…*) | Het team heeft minder spelers dan gewenst, dus individuele inschrijvingen kunnen er nog bij. |
 | **Lid van meerdere teams** | Een speler staat ook in een ander team van dezelfde competitie. |
 
-<!-- screenshot: tc-inschrijvingenlijst | Lijst Inschrijvingen met statuskolom en markering Niet compleet (fictieve leden) -->
+<figure markdown="span">
+  ![Lijst met KNLTB-inschrijvingen](../assets/img/tc-inschrijvingenlijst.png)
+  <figcaption>De lijst met inschrijvingen: status, <em>Niet compleet</em> en de teamcode. Namen en codes zijn onherkenbaar gemaakt.</figcaption>
+</figure>
 
 ### Statussen
 
