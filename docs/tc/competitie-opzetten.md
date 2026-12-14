@@ -20,7 +20,7 @@ Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een
 | **Toegestane registratietypen** | *Team en individueel*, *Alleen team* of *Alleen individueel*. |
 | **Themacode** | De kleuren en achtergrond van het formulier voor deze competitie. |
 | **CC-e-mail** | Adres(sen) die een kopie krijgen van elke bevestigingsmail. Meerdere adressen scheid je met een puntkomma. |
-| **Vergoedingen en kosten** | *KNLTB-contributie: vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
+| **Kosten en bijdragen** | *KNLTB-contributie: vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
 
 <!-- agent:end competition-fields -->
 
