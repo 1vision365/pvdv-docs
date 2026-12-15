@@ -1,0 +1,42 @@
+name: Merge Mouse docs PRs
+
+# Mouse (docs agent) opens a PR for a docs update. When the "Docs build check" is green this workflow
+# merges it and starts the Pages deploy. Only PRs from the Mouse app on a docs/ branch are touched;
+# everything else is still merged by a person. No PR code is checked out or run here.
+#
+# The deploy is started explicitly (workflow_dispatch): a merge made with the default GITHUB_TOKEN does not
+# start the push-triggered deploy workflow by itself.
+
+on:
+  workflow_run:
+    workflows: ["Docs build check"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  merge:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge the PR when it is from Mouse
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.workflow_run.pull_requests[0].number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          if [ -z "${PR:-}" ]; then echo "No PR linked to this run; skipping."; exit 0; fi
+          read -r author state head_ref head_sha <<< "$(gh api "repos/$REPO/pulls/$PR" --jq '[.user.login, .state, .head.ref, .head.sha] | @tsv')"
+          if [ "$author" != "1vision365-mouse[bot]" ] || [ "$state" != "open" ]; then
+            echo "PR #$PR by $author ($state): not for auto-merge."; exit 0
+          fi
+          case "$head_ref" in docs/*) ;; *) echo "Branch $head_ref is not docs/*; skipping."; exit 0;; esac
+          if [ "$head_sha" != "$HEAD_SHA" ]; then echo "PR got a newer commit; waiting for its check."; exit 0; fi
+          gh pr merge "$PR" --repo "$REPO" --merge --match-head-commit "$HEAD_SHA"
+          gh workflow run docs.yml --repo "$REPO" --ref main
+          echo "Merged PR #$PR and started the deploy."
