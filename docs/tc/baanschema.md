@@ -8,6 +8,26 @@ Het baanschema laat per speeldag en ronde zien welk team op welke baan speelt. H
 
 Ga naar **Instellingen → Baanschema → Banen**. Met **Standaardbanen aanmaken** krijg je de acht banen van de club: baan 1, 2, 7 en 8 buiten en baan 3 t/m 6 overdekt. Bestaande banen blijven ongewijzigd. Per baan kun je aangeven of hij overdekt is.
 
+### Baanbeschikbaarheid
+
+<!-- agent:begin court-availability -->
+Naast de banen zelf stel je in hoeveel banen de club per dag en dagdeel beschikbaar maakt voor de competitie. Dat is de baanbeschikbaarheid die je bij de KNLTB invult bij het inschrijven van teams.
+
+Ga naar **Instellingen → Baanschema → Banen** en kies **Baanbeschikbaarheid**. Per regel vul je in:
+
+| Veld | Wat vul je in? |
+|---|---|
+| **Weekdag** | De dag van de week waarop de banen beschikbaar zijn (maandag t/m zondag). |
+| **Dagdeel** | Het deel van de dag: *Ochtend*, *Middag*, *Avond* of *Hele dag*. |
+| **Beschikbare banen** | Hoeveel banen de club op deze dag en in dit dagdeel beschikbaar stelt. Het minimum is 0. |
+
+Met **Standaard baanbeschikbaarheid aanmaken** maak je de gebruikelijke beschikbaarheid aan: donderdagavond 2, vrijdagavond 8, zaterdagavond 2, zaterdag de hele dag 8 en zondag de hele dag 4. Bestaande regels blijven ongewijzigd. Na afloop zie je hoeveel regels zijn aangemaakt.
+
+De baanbeschikbaarheid komt terug in de Excel-export van de inschrijvingen, zie [Captains, export en e-mailkopie](inschrijvingen-beheren.md#captains-export-en-e-mailkopie).
+
+TODO: verify with developer: de exacte menuplek van **Baanbeschikbaarheid** (de actie staat in de lijst Banen; het menupad is niet bevestigd in de app). Screenshot nodig: Baanbeschikbaarheid.
+<!-- agent:end court-availability -->
+
 ### Baanschema-instellingen
 
 <!-- agent:begin schedule-settings -->

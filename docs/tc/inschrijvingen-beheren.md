@@ -51,6 +51,14 @@ In **Competities** vind je acties per competitie:
 - **Captains**: alle captains van de actieve teams met naam, telefoon, e-mailadres, competitiesoort en dagdeel, zodat je ze kunt benaderen. Contactgegevens die bij de inschrijving zijn ingevuld, gaan voor die uit de ledenlijst.
 - **Inschrijvingen exporteren naar Excel**: alle bevestigde en gewijzigde inschrijvingen van de competitie, met alle velden en contactgegevens.
 
+<!-- agent:begin export-courts-sheet -->
+De Excel-export bevat ook een blad **Courts** met de baanbeschikbaarheid in de indeling van de KNLTB-stap voor baanbeschikbaarheid. Het blad heeft de kolommen **Weekdag**, **Dagdeel** en **Aantal banen**, met één regel per weekdag en dagdeel die je bij [Baanbeschikbaarheid](baanschema.md#baanbeschikbaarheid) hebt ingesteld. Is er nog niets ingesteld, dan staat er de melding *Geen baanbeschikbaarheid ingesteld (Baanbeschikbaarheid).*
+
+Eerder toonde dit blad alleen het aantal overdekte en buitenbanen uit de baaninstellingen; dat is vervangen door de beschikbaarheid per dag en dagdeel.
+
+TODO: verify with developer: de Nederlandse kolomkop voor **Dagdeel** in het blad (de vertaling is niet eenduidig: *Dagdeel* of *Tijdstip*) en of de kopteksten in de export worden vertaald.
+<!-- agent:end export-courts-sheet -->
+
 ## Leden
 
 Onder **Leden** staat de KNLTB-ledenlijst met nummer, naam, geboortedatum, contactgegevens en rangen (enkel, dubbel, padel, Tenniskids). Een vinkje **Vrijwilliger** markeert vrijwilligers van de club; dat speelt een rol bij het [uitloten](uitloten.md). De lijst wordt dagelijks bijgewerkt, zie [KNLTB-import en ledensync](knltb-import-en-ledensync.md). Je kunt ook handmatig importeren met **Importeren vanuit Excel**.
