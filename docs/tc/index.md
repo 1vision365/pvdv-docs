@@ -20,11 +20,11 @@ Na het kiezen van het profiel *KNLTB* zie je het rolcentrum. Bovenaan staan tege
 
 <!-- agent:end role-center-tiles -->
 
-Daaronder staan per competitie het aantal individuele en teaminschrijvingen en het aantal uitgelote teams, en een grafiek met het verloop van de inschrijvingen. Welke competitie in de grafiek staat, stel je in bij **KNLTB-configuratie**; leeg laten toont alle competities.
+Daaronder staan per competitie het aantal individuele en teaminschrijvingen en het aantal uitgelote teams, en een grafiek met het verloop van de inschrijvingen. Welke competitie in de grafiek staat, stel je in bij **KNLTB-instellingen**; leeg laten toont alle competities.
 
 <figure markdown="span">
   ![Rolcentrum KNLTB](../assets/img/tc-rolcentrum.png)
-  <figcaption>Het rolcentrum met tegels, de lijst met competities en de grafiek met teamregistraties per dagdeel.</figcaption>
+  <figcaption>Het rolcentrum met tegels, de lijst met competities en de grafiek met teaminschrijvingen per dagdeel.</figcaption>
 </figure>
 
 ## Het menu
@@ -37,7 +37,7 @@ Daaronder staan per competitie het aantal individuele en teaminschrijvingen en h
 | **Leden** | *Leden* |
 | **Instellingen → Competitie-instellingen** | *Competities*, *Competitiesoorten*, *Competitieformaten*, *Uitlootinstellingen*, *Formulierthema's* |
 | **Instellingen → Baanschema** | *Banen*, *Sponsors*, *Wedstrijden inhalen*, *Baanschema-instellingen* |
-| **Instellingen → KNLTB-koppeling** | *KNLTB-configuratie*, *KNLTB-synchronisatie-instellingen*, *KNLTB-blad importeren*, *Importtoewijzingen* |
+| **Instellingen → KNLTB-koppeling** | *KNLTB-instellingen*, *KNLTB-synchronisatie-instellingen*, *KNLTB-blad importeren*, *Importtoewijzingen* |
 | **Competitiebijdrage** | *Uitnodigingen*, *Wedstrijden*, *Teambijdragen in Excel*, *Teambijdragen (PDF)* |
 
 <!-- agent:end role-center-menu -->
