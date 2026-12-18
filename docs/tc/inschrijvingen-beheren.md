@@ -9,13 +9,13 @@ Ga naar **Inschrijvingen → Inschrijvingen** (de pagina heet *KNLTB-inschrijvin
 | Kolom | Betekenis |
 |---|---|
 | **Competitiecode / Code voor het type competitie** | Waarvoor is ingeschreven. |
-| **Soort registratie** | *Team* of *Individueel*. |
-| **Naam van de registrant** | Het lid dat heeft ingeschreven (bij een team: meestal de captain). |
+| **Soort inschrijving** | *Team* of *Individueel*. |
+| **Naam inschrijver** | Het lid dat heeft ingeschreven (bij een team: meestal de captain). |
 | **Teamcode** | De code van het team. Een team houdt zijn code in alle competities. |
 | **Wijzigcode** | De code waarmee het lid kan wijzigen of intrekken. |
 | **Status** | *Bevestigd*, *Gewijzigd*, *Geannuleerd* of *Vervangen*. |
 | **Uitgeloot** | Het team is bij het uitloten aangewezen als uitgeloot. |
-| **Aantal spelers** | Inclusief de registrant. Leeg bij individuele inschrijvingen. |
+| **Aantal spelers** | Inclusief de inschrijver. Leeg bij individuele inschrijvingen. |
 | **Niet compleet** (kolom *Niet com…*) | Het team heeft minder spelers dan gewenst, dus individuele inschrijvingen kunnen er nog bij. |
 | **Lid van meerdere teams** | Een speler staat ook in een ander team van dezelfde competitie. |
 
@@ -35,7 +35,13 @@ Ga naar **Inschrijvingen → Inschrijvingen** (de pagina heet *KNLTB-inschrijvin
 
 ## De inschrijvingskaart
 
-Open een regel voor alle details: competitie, soort, status, registrant, rol, contactgegevens, de spelers, jeugdgegevens (captain benaderen, gewenste teamgenoten), opmerkingen en het moment van aanmaken en laatste wijziging. Onder **KNLTB-import** staan de gegevens uit de KNLTB-bladen: klasse, teamnaam en afdeling. Met **Uitnodigingen** en **Spellen** ga je naar de bijbehorende KNLTB-gegevens.
+Open een regel voor alle details: competitie, soort, status, registrant, rol, contactgegevens, de spelers, jeugdgegevens (captain benaderen, gewenste teamgenoten), opmerkingen en het moment van aanmaken en laatste wijziging. Onder **KNLTB-import** staan de gegevens uit de KNLTB-bladen: klasse, teamnaam en afdeling. Met **Uitnodigingen** en **Wedstrijden** ga je naar de bijbehorende KNLTB-gegevens.
+
+<!-- agent:begin registration-card-registrant -->
+In het blok **Inschrijver** staan onder meer de **Naam inschrijver**, de **Rol inschrijver** en de wijzigcode. Het lidnummer (**Lidnummer inschrijver**) staat bovenaan in het blok algemeen, naast de inschrijving-ID. Nieuw zijn **Ranglijst enkel inschrijver** en **Ranglijst dubbel inschrijver**: de enkel- en dubbelranglijst van de inschrijver uit de ledenlijst. Je kunt ze niet aanpassen op de kaart.
+
+Screenshot nodig: inschrijvingskaart (blok **Inschrijver**).
+<!-- agent:end registration-card-registrant -->
 
 ## Bevestiging opnieuw versturen
 
@@ -56,7 +62,7 @@ De Excel-export bevat ook een blad **Courts** met de baanbeschikbaarheid in de i
 
 Eerder toonde dit blad alleen het aantal overdekte en buitenbanen uit de baaninstellingen; dat is vervangen door de beschikbaarheid per dag en dagdeel.
 
-TODO: verify with developer: de Nederlandse kolomkop voor **Dagdeel** in het blad (de vertaling is niet eenduidig: *Dagdeel* of *Tijdstip*) en of de kopteksten in de export worden vertaald.
+TODO: verify with developer: de Nederlandse kolomkop voor **Dagdeel** in het blad (het veld *Day Part* heet in de nl-NL-vertaling van de app nu *Dagdeel*) en of de kopteksten in de export worden vertaald.
 <!-- agent:end export-courts-sheet -->
 
 ## Leden

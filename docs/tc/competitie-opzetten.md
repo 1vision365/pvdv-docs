@@ -17,16 +17,16 @@ Ga naar **Instellingen → Competitie-instellingen → Competities** en maak een
 | **Uiterste aanpassingsdatum** | Laatste dag waarop leden hun inschrijving via het formulier kunnen wijzigen of intrekken. Leeg: dezelfde datum als de inschrijfdeadline. Daarna liggen de inschrijvingen vast bij de KNLTB. |
 | **Actief** | Alleen actieve competities zijn in het formulier te kiezen. |
 | **Leeftijdscategorie** | *Senior* of *Jeugd*. Dit bepaalt hoe het formulier eruitziet (zie [Jeugdinschrijving](../leden/inschrijven-jeugd.md)). |
-| **Toegestane registratietypen** | *Team en individueel*, *Alleen team* of *Alleen individueel*. |
+| **Toegestane soorten inschrijving** | *Team en individueel*, *Alleen team* of *Alleen individueel*. |
 | **Themacode** | De kleuren en achtergrond van het formulier voor deze competitie. |
 | **CC-e-mail** | Adres(sen) die een kopie krijgen van elke bevestigingsmail. Meerdere adressen scheid je met een puntkomma. |
-| **Kosten en bijdragen** | *KNLTB-contributie: vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
+| **Kosten en bijdragen** | *KNLTB-bijdrage vrijdagteams*, *KNLTB-bijdrage andere teams*, schoonmaakkosten per team, prijs en aankoopprijs per blikje. Ze worden gebruikt bij de [teambijdragen](teambijdragen.md). |
 
 <!-- agent:end competition-fields -->
 
 <figure markdown="span">
   ![Competitiekaart](../assets/img/tc-competitiekaart.png)
-  <figcaption>De competitiekaart. Onder <em>Inschrijvingen</em> zie je direct hoeveel actieve registraties, teams, individuele inschrijvingen en uitgelote teams er zijn.</figcaption>
+  <figcaption>De competitiekaart. Onder <em>Inschrijvingen</em> zie je direct hoeveel actieve inschrijvingen, teams, individuele inschrijvingen en uitgelote teams er zijn.</figcaption>
 </figure>
 
 !!! warning "Let op de volgorde"
