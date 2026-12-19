@@ -35,6 +35,14 @@ Voor de seniorencompetitie schrijft **één persoon** het hele team in: de *insc
 !!! tip "Alternatieve competitiesoort"
     Met een alternatieve competitiesoort geef je een voorkeur op voor het geval de eerste keuze niet doorgaat. Het is alleen informatief voor de TC.
 
+<!-- agent:begin form-day-members -->
+
+## Dagleden
+
+Voor sommige competities mogen dagleden niet meedoen. Vul je als inschrijver of speler een daglid in voor zo'n competitie, dan verschijnt onder het formulier een rode melding met de naam van het lid. De knop **Versturen** blijft grijs. Haal het lid uit de inschrijving om verder te gaan, of neem contact op met de TC.
+
+<!-- agent:end form-day-members -->
+
 ## Na het versturen
 
 Je ziet een bevestiging met je **wijzigcode** van acht tekens. Bewaar die goed: je hebt hem nodig om later te wijzigen of in te trekken. Dezelfde code staat in de bevestigingsmail. Lees verder bij [Na je inschrijving](na-inschrijving.md).
